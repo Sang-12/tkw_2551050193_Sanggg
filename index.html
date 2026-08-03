@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedCare SaaS — Nền Tảng Quản Lý Phòng Khám & Y Tế Trực Tuyến</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./dist/output.css">
+</head>
+<body class="bg-surface font-body text-ink antialiased">
+
+  <!-- Skip Link cho Accessibility -->
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:bg-brand-600 focus:px-4 focus:py-2 focus:text-white">
+    Bỏ qua đến nội dung chính
+  </a>
+
+  <!-- SECTION 1: NAVBAR -->
+  <header class="sticky top-0 z-40 w-full border-b border-line bg-surface/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+      <a href="#" class="flex items-center gap-2 text-xl font-bold font-display text-brand-600">
+        <svg class="h-7 w-7 fill-current" viewBox="0 0 24 24"><path d="M19 10.5h-5.5V5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v5.5H5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5h5.5V19c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-5.5H19c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5z"/></svg>
+        MedCare SaaS
+      </a>
+
+      <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="#tinh-nang" class="hover:text-brand-600 transition-colors">Tính năng</a>
+        <a href="#so-lieu" class="hover:text-brand-600 transition-colors">Hiệu quả</a>
+        <a href="#cam-nhan" class="hover:text-brand-600 transition-colors">Đánh giá</a>
+        <a href="#bang-gia" class="hover:text-brand-600 transition-colors">Bảng giá</a>
+        <a href="#faq" class="hover:text-brand-600 transition-colors">Hỏi đáp</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#login" class="btn btn-outline hidden sm:inline-flex">Đăng nhập</a>
+        <a href="#dung-thu" class="btn btn-primary">Dùng thử 14 ngày</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- SECTION 2: HERO -->
+    <section aria-labelledby="hero-title" class="section grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+      <div class="space-y-6 text-center lg:text-left">
+        <span class="inline-block rounded-full bg-sky-100 px-3.5 py-1 text-xs font-semibold text-brand-600">
+          Giải pháp Y tế số 2026
+        </span>
+        <h1 id="hero-title" class="font-display text-4xl font-extrabold tracking-tight sm:text-5xl lg:leading-tight">
+          Tối ưu vận hành phòng khám &amp; Khám bệnh từ xa chỉ trên một nền tảng
+        </h1>
+        <p class="text-lg text-muted">
+          Đặt lịch khám trong 30 giây, tạo đơn thuốc điện tử chuẩn Bộ Y tế, đồng bộ hồ sơ bệnh án đa nền tảng cho hơn 500+ phòng khám toàn quốc.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+          <a href="#dang-ky" class="btn btn-primary w-full sm:w-auto text-base py-3 px-6">
+            Khởi tạo phòng khám ngay
+          </a>
+          <button type="button" class="btn btn-outline w-full sm:w-auto text-base py-3 px-6">
+            Xem Video Demo (2 phút)
+          </button>
+        </div>
+      </div>
+      <div class="relative mx-auto w-full max-w-lg lg:max-w-none">
+        <div class="rounded-2xl border border-line bg-slate-100 p-4 shadow-xl">
+          <div class="aspect-video w-full rounded-lg bg-sky-900/10 flex items-center justify-center text-brand-600 font-semibold">
+            [Giao diện Dashboard Bác sĩ &amp; Telehealth]
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: LOGO KHÁCH HÀNG / ĐỐI TÁC -->
+    <section aria-labelledby="doi-tac-title" class="border-y border-line bg-slate-50 py-10">
+      <div class="mx-auto max-w-6xl px-5 text-center">
+        <h2 id="doi-tac-title" class="text-sm font-semibold uppercase tracking-wider text-muted">
+          Tin dùng bởi các hệ thống y tế hàng đầu
+        </h2>
+        <ul class="mt-6 flex flex-wrap items-center justify-center gap-8 md:gap-16 opacity-75 font-display font-bold text-lg text-slate-600">
+          <li>Bệnh viện Hoàn Mỹ</li>
+          <li>Phòng khám Victoria</li>
+          <li>Nha khoa Kim</li>
+          <li>Hệ thống Medlatec</li>
+          <li>Pharmacity Clinic</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TÍNH NĂNG -->
+    <section id="tinh-nang" aria-labelledby="tinh-nang-title" class="section">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 id="tinh-nang-title" class="font-display text-3xl font-bold sm:text-4xl">
+          Mọi công cụ bạn cần để số hóa phòng khám
+        </h2>
+        <p class="mt-3 text-muted">Giảm 80% thời gian thủ tục hành chính, tập trung tối đa cho công tác chuyên môn khám chữa bệnh.</p>
+      </div>
+
+      <ul class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <li class="rounded-card border border-line p-6 hover:shadow-md transition-shadow">
+          <div class="h-10 w-10 rounded-lg bg-sky-100 text-brand-600 flex items-center justify-center mb-4 font-bold">01</div>
+          <h3 class="font-display text-xl font-semibold mb-2">Đặt lịch &amp; Khám Telehealth</h3>
+          <p class="text-muted text-sm">Tự động nhắc lịch qua Zalo/SMS, gọi video call HD mã hóa bảo mật end-to-end.</p>
+        </li>
+        <li class="rounded-card border border-line p-6 hover:shadow-md transition-shadow">
+          <div class="h-10 w-10 rounded-lg bg-sky-100 text-brand-600 flex items-center justify-center mb-4 font-bold">02</div>
+          <h3 class="font-display text-xl font-semibold mb-2">Hồ sơ bệnh án EMR</h3>
+          <p class="text-muted text-sm">Lưu trữ tiền sử bệnh, kết quả xét nghiệm, hình ảnh X-quang chuẩn liên thông dữ liệu.</p>
+        </li>
+        <li class="rounded-card border border-line p-6 hover:shadow-md transition-shadow">
+          <div class="h-10 w-10 rounded-lg bg-sky-100 text-brand-600 flex items-center justify-center mb-4 font-bold">03</div>
+          <h3 class="font-display text-xl font-semibold mb-2">Đơn thuốc điện tử</h3>
+          <p class="text-muted text-sm">Kê đơn nhanh theo mẫu sẵn, tích hợp chữ ký số bác sĩ và liên thông cổng Dược Quốc gia.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SECTION 5: SỐ LIỆU -->
+    <section id="so-lieu" aria-labelledby="so-lieu-title" class="bg-brand-600 text-white py-16">
+      <div class="mx-auto max-w-6xl px-5">
+        <h2 id="so-lieu-title" class="sr-only">Số liệu ấn tượng của MedCare</h2>
+        <ul class="grid grid-cols-2 gap-8 text-center md:grid-cols-4">
+          <li>
+            <p class="font-display text-4xl font-extrabold lg:text-5xl">500+</p>
+            <p class="mt-2 text-sky-100 text-sm">Phòng khám tin dùng</p>
+          </li>
+          <li>
+            <p class="font-display text-4xl font-extrabold lg:text-5xl">1.2M+</p>
+            <p class="mt-2 text-sky-100 text-sm">Lượt khám thành công</p>
+          </li>
+          <li>
+            <p class="font-display text-4xl font-extrabold lg:text-5xl">99.8%</p>
+            <p class="mt-2 text-sky-100 text-sm">Tỉ lệ hài lòng</p>
+          </li>
+          <li>
+            <p class="font-display text-4xl font-extrabold lg:text-5xl">3 phút</p>
+            <p class="mt-2 text-sky-100 text-sm">Thời gian kết nối trung bình</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CẢM NHẬN KHÁCH HÀNG -->
+    <section id="cam-nhan" aria-labelledby="cam-nhan-title" class="section">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 id="cam-nhan-title" class="font-display text-3xl font-bold sm:text-4xl">
+          Được tin tưởng bởi các bác sĩ hàng đầu
+        </h2>
+      </div>
+
+      <ul class="grid gap-8 md:grid-cols-2">
+        <li class="rounded-card border border-line p-8 bg-slate-50">
+          <p class="text-ink italic">"MedCare giúp phòng khám Nhi của tôi cắt giảm hoàn toàn thời gian chờ đợi. Bệnh nhân nhận đơn thuốc qua app ngay khi vừa khám xong."</p>
+          <div class="mt-6 flex items-center gap-4">
+            <div class="h-12 w-12 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold">BS</div>
+            <div>
+              <h3 class="font-display font-semibold">BS. Nguyễn Văn An</h3>
+              <p class="text-xs text-muted">Trưởng phòng khám Nhi An Đức</p>
+            </div>
+          </div>
+        </li>
+        <li class="rounded-card border border-line p-8 bg-slate-50">
+          <p class="text-ink italic">"Tính năng tư vấn từ xa tuyệt vời. Tôi có thể theo dõi chỉ số huyết áp hàng ngày cho bệnh nhân mạn tính mà họ không cần đến phòng khám."</p>
+          <div class="mt-6 flex items-center gap-4">
+            <div class="h-12 w-12 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold">BS</div>
+            <div>
+              <h3 class="font-display font-semibold">TS.BS. Lê Thị Mai</h3>
+              <p class="text-xs text-muted">Chuyên khoa Tim mạch - Hà Nội</p>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SECTION 7: BẢNG GIÁ -->
+    <section id="bang-gia" aria-labelledby="bang-gia-title" class="section bg-slate-50 rounded-3xl my-10">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 id="bang-gia-title" class="font-display text-3xl font-bold sm:text-4xl">
+          Bảng giá linh hoạt theo quy mô
+        </h2>
+        <p class="mt-3 text-muted">Không phí khởi tạo. Miễn phí nâng cấp tính năng trọn đời.</p>
+      </div>
+
+      <ul class="grid gap-8 lg:grid-cols-3 items-stretch">
+        <li class="rounded-card border border-line bg-surface p-8 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-2xl font-bold">Gói Khởi Tạo</h3>
+            <p class="text-xs text-muted mt-1">Dành cho bác sĩ độc lập</p>
+            <p class="my-6"><span class="font-display text-4xl font-extrabold">299.000đ</span><span class="text-muted">/tháng</span></p>
+            <ul class="space-y-3 text-sm text-muted mb-8">
+              <li>✓ Tối đa 1 Bác sĩ</li>
+              <li>✓ 300 Lượt khám/tháng</li>
+              <li>✓ Quản lý đơn thuốc cơ bản</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-outline w-full">Đăng ký ngay</button>
+        </li>
+
+        <li class="rounded-card border-2 border-brand-600 bg-surface p-8 flex flex-col justify-between relative shadow-lg">
+          <span class="absolute -top-3 right-6 bg-brand-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Phổ biến nhất</span>
+          <div>
+            <h3 class="font-display text-2xl font-bold">Gói Chuyên Nghiệp</h3>
+            <p class="text-xs text-muted mt-1">Dành cho phòng khám vừa</p>
+            <p class="my-6"><span class="font-display text-4xl font-extrabold text-brand-600">799.000đ</span><span class="text-muted">/tháng</span></p>
+            <ul class="space-y-3 text-sm text-muted mb-8">
+              <li>✓ Tối đa 5 Bác sĩ</li>
+              <li>✓ Không giới hạn lượt khám</li>
+              <li>✓ Khám Video Call HD</li>
+              <li>✓ Nhắc lịch hẹn Zalo OA</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-primary w-full">Dùng thử 14 ngày</button>
+        </li>
+
+        <li class="rounded-card border border-line bg-surface p-8 flex flex-col justify-between">
+          <div>
+            <h3 class="font-display text-2xl font-bold">Chuỗi Phòng Khám</h3>
+            <p class="text-xs text-muted mt-1">Dành cho đa khoa &amp; chuỗi</p>
+            <p class="my-6"><span class="font-display text-4xl font-extrabold">1.999.000đ</span><span class="text-muted">/tháng</span></p>
+            <ul class="space-y-3 text-sm text-muted mb-8">
+              <li>✓ Không giới hạn Bác sĩ</li>
+              <li>✓ Kết nối máy xét nghiệm</li>
+              <li>✓ Báo cáo doanh thu chuyên sâu</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-outline w-full">Liên hệ tư vấn</button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SECTION 8: CÂU HỎI THƯỜNG GẶP -->
+    <section id="faq" aria-labelledby="faq-title" class="section max-w-4xl">
+      <div class="text-center mb-12">
+        <h2 id="faq-title" class="font-display text-3xl font-bold sm:text-4xl">
+          Câu hỏi thường gặp
+        </h2>
+      </div>
+
+      <ul class="space-y-6">
+        <li class="border-b border-line pb-6">
+          <h3 class="font-display text-lg font-semibold text-ink">Dữ liệu bệnh nhân có được an toàn bảo mật không?</h3>
+          <p class="mt-2 text-sm text-muted">MedCare tuân thủ tiêu chuẩn mã hóa AES-256 và quy định bảo vệ dữ liệu sức khỏe cá nhân của Bộ Y tế.</p>
+        </li>
+        <li class="border-b border-line pb-6">
+          <h3 class="font-display text-lg font-semibold text-ink">Tôi có cần mua thêm thiết bị phần cứng không?</h3>
+          <p class="mt-2 text-sm text-muted">Không. Hệ thống hoạt động hoàn toàn trên nền tảng Web và App di động, chỉ cần máy tính hoặc điện thoại có internet.</p>
+        </li>
+        <li class="border-b border-line pb-6">
+          <h3 class="font-display text-lg font-semibold text-ink">Làm thế nào để liên thông đơn thuốc lên Cổng Dược Quốc Gia?</h3>
+          <p class="mt-2 text-sm text-muted">Phần mềm đã tích hợp sẵn API liên thông tự động ngay khi bác sĩ hoàn tất ký số trên đơn thuốc.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SECTION 9: CTA -->
+    <section aria-labelledby="cta-title" class="section">
+      <div class="rounded-3xl bg-slate-900 text-white p-10 md:p-16 text-center">
+        <h2 id="cta-title" class="font-display text-3xl font-bold sm:text-4xl">
+          Sẵn sàng chuyển đổi số phòng khám của bạn?
+        </h2>
+        <p class="mt-4 text-slate-300 max-w-xl mx-auto">Cài đặt chỉ mất 10 phút. Không cần thẻ tín dụng khi đăng ký dùng thử.</p>
+        <div class="mt-8 flex justify-center gap-4">
+          <a href="#dang-ky" class="btn btn-primary py-3 px-8 text-base">Bắt đầu dùng thử miễn phí</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SECTION 10: FOOTER -->
+  <footer class="border-t border-line bg-slate-50 py-12">
+    <div class="mx-auto max-w-6xl px-5 flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-muted">
+      <p>© 2026 MedCare SaaS. Tất cả quyền được bảo lưu.</p>
+      <nav aria-label="Điều hướng chân trang" class="flex gap-6">
+        <a href="#" class="hover:text-brand-600">Điều khoản dịch vụ</a>
+        <a href="#" class="hover:text-brand-600">Chính sách bảo mật</a>
+        <a href="#" class="hover:text-brand-600">Hỗ trợ kỹ thuật 24/7</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
