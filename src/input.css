@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+    /* 1. Hệ thống màu sắc (Colors) */
+    --color-brand-600: #0284c7;
+    --color-accent-500: #e11d48;
+    --color-ink: #0f172a;
+    --color-muted: #64748b;
+    --color-surface: #ffffff;
+    --color-line: #e2e8f0;
+
+    /* 2. Typography */
+    --font-display: "Manrope", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+    /* 3. Hình học (Geometry) */
+    --radius-card: 16px;
+}
