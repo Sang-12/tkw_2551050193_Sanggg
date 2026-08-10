@@ -51,4 +51,3 @@
   * Class Tailwind: `rounded-card`
 * **Quy ước gốc:**
   * 1 rem = 16px
->>>>>>> refs/heads/buoi-1
