@@ -1,19 +1,36 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
-    /* 1. Hệ thống màu sắc (Colors) */
     --color-brand-600: #0284c7;
+    --color-brand-700: #0369a1;
     --color-accent-500: #e11d48;
     --color-ink: #0f172a;
     --color-muted: #64748b;
     --color-surface: #ffffff;
     --color-line: #e2e8f0;
 
-    /* 2. Typography */
-    --font-display: "Manrope", sans-serif;
-    --font-body: "Inter", sans-serif;
+    --font-display: "Manrope", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, sans-serif;
 
-    /* 3. Hình học (Geometry) */
-    --radius-card: 16px;
+    --radius-card: 1rem;
+}
+
+@layer utilities {
+    .section {
+        @apply mx-auto w-full max-w-6xl px-5 py-20 lg:py-28;
+    }
+
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors cursor-pointer;
+    }
+
+    .btn-primary {
+        @apply bg-brand-600 text-white hover:bg-brand-700;
+    }
+
+    .btn-outline {
+        @apply border border-line text-ink hover:bg-slate-50;
+    }
 }
