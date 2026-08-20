@@ -1,4 +1,13 @@
 {
+<<<<<<< HEAD
+  "name": "tkw_2551050193_sang",
+  "version": "1.0.0",
+  "description": "Chủ đề: Y tế ",
+  "main": "index.js",
+  "scripts": {
+    "dev":"tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+=======
   "name": "tkw_2551050193_sanggg",
   "version": "1.0.0",
   "description": "",
@@ -11,17 +20,26 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Sang-12/tkw_2551050193_Sanggg.git"
+>>>>>>> af0e56ba732919da9befdfbed09dcd5ee0c60318
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
+<<<<<<< HEAD
+  "description": "",
+=======
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/Sang-12/tkw_2551050193_Sanggg/issues"
   },
   "homepage": "https://github.com/Sang-12/tkw_2551050193_Sanggg#readme",
+>>>>>>> af0e56ba732919da9befdfbed09dcd5ee0c60318
   "dependencies": {
     "@tailwindcss/cli": "^4.3.3",
     "tailwindcss": "^4.3.3"
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> af0e56ba732919da9befdfbed09dcd5ee0c60318
