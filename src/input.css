@@ -17,6 +17,10 @@
   --radius-card: 1rem;
 }
 
+.card{
+  @apply rounded-2xl border border-line bg-white p-8 flex flex-col justify-between hover:shadow-lg transition-shadow
+}
+
 @layer utilities {
   .section {
     @apply mx-auto w-full max-w-6xl px-5 py-20 lg:py-28;
