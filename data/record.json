@@ -1,0 +1,92 @@
+[
+  {
+    "id": "MC-2607-101",
+    "trader": "Bệnh nhân Nguyễn Văn An",
+    "category": "Nhi khoa",
+    "status": "da-chot",
+    "weight": 2,
+    "amount": 1500000,
+    "date": "2026-08-24"
+  },
+  {
+    "id": "MC-2607-102",
+    "trader": "Bệnh nhân Trần Thị Mai",
+    "category": "Khám Nội",
+    "status": "da-chot",
+    "weight": 1,
+    "amount": 850000,
+    "date": "2026-08-24"
+  },
+  {
+    "id": "MC-2607-103",
+    "trader": "Bệnh nhân Lê Hoàng Nam",
+    "category": "Tim mạch",
+    "status": "cho-duyet",
+    "weight": 3,
+    "amount": 3500000,
+    "date": "2026-08-23"
+  },
+  {
+    "id": "MC-2607-104",
+    "trader": "Phòng Khám An Đức",
+    "category": "Tai Mũi Họng",
+    "status": "da-chot",
+    "weight": 15,
+    "amount": 18000000,
+    "date": "2026-08-23"
+  },
+  {
+    "id": "MC-2607-105",
+    "trader": "BS. Phạm Văn Đức",
+    "category": "Răng Hàm Mặt",
+    "status": "da-chot",
+    "weight": 8,
+    "amount": 12000000,
+    "date": "2026-08-22"
+  },
+  {
+    "id": "MC-2607-106",
+    "trader": "Bác Sĩ Nguyễn Văn A",
+    "category": "Khám Nội",
+    "status": "da-chot",
+    "weight": 10,
+    "amount": 14250000,
+    "date": "2026-08-21"
+  },
+  {
+    "id": "MC-2607-107",
+    "trader": "Bệnh nhân Đặng Thu Hà",
+    "category": "Sản phụ khoa",
+    "status": "da-huy",
+    "weight": 1,
+    "amount": 600000,
+    "date": "2026-08-20"
+  },
+  {
+    "id": "MC-2607-108",
+    "trader": "Nha Khoa Kim Cần Thơ",
+    "category": "Răng Hàm Mặt",
+    "status": "da-chot",
+    "weight": 20,
+    "amount": 42000000,
+    "date": "2026-08-19"
+  },
+  {
+    "id": "MC-2607-109",
+    "trader": "Bệnh nhân Võ Minh Trí",
+    "category": "Thần kinh",
+    "status": "cho-duyet",
+    "weight": 2,
+    "amount": 2100000,
+    "date": "2026-08-18"
+  },
+  {
+    "id": "MC-2607-110",
+    "trader": "Trung Tâm Y Tế Quận 1",
+    "category": "Khám Nội",
+    "status": "da-chot",
+    "weight": 25,
+    "amount": 27000000,
+    "date": "2026-08-17"
+  }
+]

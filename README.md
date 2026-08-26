@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-
-=======
 # MedCare SaaS - Hệ thống Y tế Trực tuyến
 
 **Môn học:** Thiết kế Web (INTE03010)
@@ -51,4 +48,10 @@
   * Class Tailwind: `rounded-card`
 * **Quy ước gốc:**
   * 1 rem = 16px
->>>>>>> refs/heads/buoi-1
+
+Các breakpoints:
+sm: dung cho màn hình nhỏ/điện thoại xoay ngang (640px)
+md: máy tính bảng/tablet (768px)
+lg: màn hình máy tính xách tay/laptop (1024px)
+xl: màn hình máy tính lớn/destop (1280px)
+2xl: màn hình có độ phân giải cực lớn (>=1280)
