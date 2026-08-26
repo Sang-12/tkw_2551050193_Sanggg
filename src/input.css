@@ -1,3 +1,41 @@
+<<<<<<< HEAD
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-600: #0284c7;
+  --color-brand-700: #0369a1;
+  --color-accent-500: #e11d48;
+  --color-ink: #0f172a;
+  --color-muted: #64748b;
+  --color-surface: #ffffff;
+  --color-line: #e2e8f0;
+
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --radius-card: 1rem;
+}
+
+.card{
+  @apply rounded-2xl border border-line bg-white p-8 flex flex-col justify-between hover:shadow-lg transition-shadow
+}
+
+@layer utilities {
+  .section {
+    @apply mx-auto w-full max-w-6xl px-5 py-20 lg:py-28;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors cursor-pointer;
+  }
+  .btn-primary {
+    @apply bg-brand-600 text-white hover:bg-brand-700;
+  }
+  .btn-outline {
+    @apply border border-line text-ink hover:bg-slate-50;
+  }
+=======
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
 @import "tailwindcss";
 
@@ -16,4 +54,5 @@
 
     /* 3. Hình học (Geometry) */
     --radius-card: 16px;
+>>>>>>> origin/main
 }
