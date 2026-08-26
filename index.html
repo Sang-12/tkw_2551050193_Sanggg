@@ -37,18 +37,35 @@
       </a>
 
       <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="index.html" class="hover:text-brand-600 transition-colors">Trang chủ</a>
         <a href="#tinh-nang" class="hover:text-brand-600 transition-colors">Tính năng</a>
         <a href="#so-lieu" class="hover:text-brand-600 transition-colors">Hiệu quả</a>
         <a href="#cam-nhan" class="hover:text-brand-600 transition-colors">Đánh giá</a>
-        <a href="#bang-gia" class="hover:text-brand-600 transition-colors">Bảng giá</a>
+        <a href="price.html" class="hover:text-brand-600 transition-colors">Bảng giá</a>
         <a href="#faq" class="hover:text-brand-600 transition-colors">Hỏi đáp</a>
       </nav>
 
       <div class="flex items-center gap-3">
+        <button id="mobile-menu-btn" type="button" class="md:hidden rounded-lg p-2 text-slate-600 hover:bg-slate-100 focus:outline-none" aria-label="Mở menu">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+        </button>
         <a href="#login" class="btn btn-outline hidden sm:inline-flex hover:bg-slate-100 transition-all">Đăng nhập</a>
         <a href="#dung-thu" class="btn btn-primary shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all">Dùng thử 14 ngày</a>
       </div>
     </div>
+    <!-- Menu Mobile Dropdown -->
+<div id="mobile-menu" class="hidden border-t border-line bg-white/95 px-5 py-4 shadow-lg backdrop-blur-md md:hidden">
+  <nav class="flex flex-col space-y-3 font-medium text-sm">
+    <a href="index.html" class="py-1 hover:text-brand-600">Trang chủ</a>
+    <a href="#tinh-nang" class="py-1 hover:text-brand-600">Tính năng</a>
+    <a href="#so-lieu" class="py-1 hover:text-brand-600">Hiệu quả</a>
+    <a href="#cam-nhan" class="py-1 hover:text-brand-600">Đánh giá</a>
+    <a href="price.html" class="py-1 hover:text-brand-600">Bảng giá</a>
+    <a href="#faq" class="py-1 hover:text-brand-600">Hỏi đáp</a>
+  </nav>
+</div>
   </header>
 
   <main id="main">
@@ -386,6 +403,6 @@
       </nav>
     </div>
   </footer>
-
+<script src=./js/nav.js defer></script>
 </body>
 </html>

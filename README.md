@@ -49,9 +49,9 @@
 * **Quy ước gốc:**
   * 1 rem = 16px
 
----
-
-## Cài đặt & Khởi chạy (Tailwind CSS v4)
-1. Cài đặt thư viện: `npm install`
-2. Chạy môi trường phát triển (Dev server): `npm run dev`
-3. Theo dõi file `index.html` bằng Live Server trên VS Code.
+Các breakpoints:
+sm: dung cho màn hình nhỏ/điện thoại xoay ngang (640px)
+md: máy tính bảng/tablet (768px)
+lg: màn hình máy tính xách tay/laptop (1024px)
+xl: màn hình máy tính lớn/destop (1280px)
+2xl: màn hình có độ phân giải cực lớn (>=1280)
