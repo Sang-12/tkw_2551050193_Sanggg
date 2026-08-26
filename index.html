@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi" class="scroll-smooth">
+<<<<<<< HEAD
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -405,4 +406,249 @@
   </footer>
 <script src=./js/nav.js defer></script>
 </body>
+=======
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCare SaaS - Nền Tảng Quản Lý Phòng Khám & Khám Bệnh Từ Xa</title>
+    <!-- Import Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS đã compile -->
+    <link rel="stylesheet" href="./dist/output.css">
+</head>
+
+<body class="bg-surface text-ink font-body antialiased">
+
+    <!-- Skip Link cho Accessibility -->
+    <a href="#main"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-brand-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-md">
+        Bỏ qua đến nội dung chính
+    </a>
+
+    <!-- 1. NAVBAR SECTION -->
+    <header class="sticky top-0 z-40 border-b border-line bg-surface/90 backdrop-blur-md">
+        <nav aria-label="Điều hướng chính" class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+            <a href="#" class="flex items-center gap-2 font-display text-xl font-bold text-ink">
+                <span
+                    class="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-white font-bold">+</span>
+                MedCare <span class="text-brand-600">SaaS</span>
+            </a>
+
+            <ul class="hidden items-center gap-8 font-medium text-muted md:flex">
+                <li><a href="#tinh-nang" class="hover:text-brand-600 transition-colors">Tính năng</a></li>
+                <li><a href="#so-lieu" class="hover:text-brand-600 transition-colors">Thống kê</a></li>
+                <li><a href="#bang-gia" class="hover:text-brand-600 transition-colors">Bảng giá</a></li>
+                <li><a href="#faq" class="hover:text-brand-600 transition-colors">Hỏi đáp</a></li>
+            </ul>
+
+            <div class="flex items-center gap-3">
+                <a href="#demo" class="btn btn-outline hidden sm:inline-flex">Xem Demo</a>
+                <a href="#dang-ky" class="btn btn-primary">Dùng thử miễn phí</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- 2. HERO SECTION (Chỉ dùng 1 H1 duy nhất) -->
+        <section aria-labelledby="hero-title"
+            class="section-container grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
+            <div>
+                <span class="inline-block font-semibold text-accent-500 text-sm tracking-wider uppercase mb-3">
+                    Giải pháp Y tế Kỹ thuật số 4.0
+                </span>
+                <h1 id="hero-title"
+                    class="font-display text-4xl font-extrabold text-ink sm:text-5xl leading-tight mb-6">
+                    Quản lý phòng khám thông minh & Khám bệnh từ xa
+                </h1>
+                <p class="text-muted text-lg mb-8 leading-relaxed">
+                    Nền tảng giúp tối ưu hóa quy trình khám chữa bệnh, giảm 80% thời gian chờ đợi và kết nối bác sĩ với
+                    bệnh nhân mọi lúc, mọi nơi.
+                </p>
+                <div class="flex flex-wrap items-center gap-4">
+                    <a href="#dang-ky" class="btn btn-primary px-6 py-3 text-base">Tạo tài khoản phòng khám</a>
+                    <button type="button" class="btn btn-outline px-6 py-3 text-base">
+                        <span>▶</span> Xem Video hướng dẫn
+                    </button>
+                </div>
+            </div>
+
+            <div class="rounded-card border border-line bg-surface-subtle p-8 text-center shadow-sm">
+                <div class="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-sky-100 text-3xl">
+                    🏥
+                </div>
+                <h2 class="font-display text-xl font-bold text-ink mb-2">Hệ thống Đặt lịch & Bệnh án Điện tử</h2>
+                <p class="text-muted text-sm">Giao diện quản lý trực quan chuẩn ISO Y tế</p>
+            </div>
+        </section>
+
+        <!-- 3. LOGO KHÁCH HÀNG SECTION -->
+        <section aria-labelledby="khach-hang-title" class="border-y border-line bg-surface-subtle py-12">
+            <div class="mx-auto max-w-6xl px-5 text-center">
+                <h2 id="khach-hang-title" class="sr-only">Đối tác và Khách hàng</h2>
+                <p class="text-xs font-semibold uppercase tracking-widest text-muted mb-6">Được tin dùng bởi 500+ Phòng
+                    khám & Bệnh viện toàn quốc</p>
+                <ul class="flex flex-wrap items-center justify-center gap-8 opacity-70">
+                    <li class="font-bold text-muted">Phòng Khám Hoàn Mỹ</li>
+                    <li class="font-bold text-muted">Y Tế Sài Gòn</li>
+                    <li class="font-bold text-muted">Nha Khoa VietSmile</li>
+                    <li class="font-bold text-muted">MediLatec</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 4. TÍNH NĂNG SECTION -->
+        <section id="tinh-nang" aria-labelledby="tinh-nang-title" class="section-container">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 id="tinh-nang-title" class="font-display text-3xl font-bold text-ink mb-4">Tính năng nổi bật</h2>
+                <p class="text-muted">Đầy đủ công cụ vận hành phòng khám hiện đại trên một nền tảng duy nhất.</p>
+            </div>
+            <ul class="grid md:grid-cols-3 gap-8">
+                <li class="border border-line rounded-card p-6 bg-surface">
+                    <h3 class="font-display text-xl font-bold mb-2">Lịch khám thông minh</h3>
+                    <p class="text-muted text-sm">Tự động điều phối lịch hẹn, gửi tin nhắn SMS/Zalo nhắc lịch khám tự
+                        động.</p>
+                </li>
+                <li class="border border-line rounded-card p-6 bg-surface">
+                    <h3 class="font-display text-xl font-bold mb-2">Bệnh án điện tử</h3>
+                    <p class="text-muted text-sm">Lưu trữ lịch sử khám, đơn thuốc, kết quả xét nghiệm an toàn và bảo
+                        mật.</p>
+                </li>
+                <li class="border border-line rounded-card p-6 bg-surface">
+                    <h3 class="font-display text-xl font-bold mb-2">Tư vấn Telehealth</h3>
+                    <p class="text-muted text-sm">Gọi video bác sĩ - bệnh nhân chất lượng HD, kê đơn thuốc trực tuyến.
+                    </p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 5. SỐ LIỆU SECTION -->
+        <section id="so-lieu" aria-labelledby="so-lieu-title" class="bg-surface-subtle py-16 border-y border-line">
+            <div class="mx-auto max-w-6xl px-5">
+                <h2 id="so-lieu-title" class="sr-only">Thống kê hiệu quả</h2>
+                <ul class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <li>
+                        <p class="font-display text-4xl font-extrabold text-brand-600">500k+</p>
+                        <p class="text-muted text-sm mt-1">Lượt khám hoàn tất</p>
+                    </li>
+                    <li>
+                        <p class="font-display text-4xl font-extrabold text-brand-600">99.9%</p>
+                        <p class="text-muted text-sm mt-1">Thời gian hoạt động</p>
+                    </li>
+                    <li>
+                        <p class="font-display text-4xl font-extrabold text-brand-600">1,200+</p>
+                        <p class="text-muted text-sm mt-1">Bác sĩ tin dùng</p>
+                    </li>
+                    <li>
+                        <p class="font-display text-4xl font-extrabold text-brand-600">4.9/5</p>
+                        <p class="text-muted text-sm mt-1">Đánh giá hài lòng</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 6. CẢM NHẬN SECTION -->
+        <section aria-labelledby="cam-nhan-title" class="section-container">
+            <h2 id="cam-nhan-title" class="font-display text-3xl font-bold text-center text-ink mb-12">Khách hàng nói gì
+                về chúng tôi</h2>
+            <ul class="grid md:grid-cols-2 gap-8">
+                <li class="border border-line rounded-card p-6 bg-surface">
+                    <p class="text-muted mb-4">"MedCare giúp phòng khám của tôi giảm hẳn tình trạng quá tải vào giờ cao
+                        điểm. Bệnh nhân rất thích việc tự đặt lịch trước."</p>
+                    <p class="font-bold text-ink text-sm">BS. Nguyễn Văn A - Trưởng khoa Bệnh viện Y</p>
+                </li>
+                <li class="border border-line rounded-card p-6 bg-surface">
+                    <p class="text-muted mb-4">"Giao diện dễ dùng, nhân viên y tế của tôi chỉ mất 15 phút là đã sử dụng
+                        thành thạo toàn bộ hệ thống."</p>
+                    <p class="font-bold text-ink text-sm">Đồng sáng lập Phòng khám Nha khoa B</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 7. BẢNG GIÁ SECTION -->
+        <section id="bang-gia" aria-labelledby="bang-gia-title" class="bg-surface-subtle py-20 border-y border-line">
+            <div class="mx-auto max-w-6xl px-5">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <h2 id="bang-gia-title" class="font-display text-3xl font-bold text-ink mb-4">Bảng giá linh hoạt
+                    </h2>
+                    <p class="text-muted">Chọn gói giải pháp phù hợp nhất với quy mô phòng khám của bạn.</p>
+                </div>
+                <ul class="grid md:grid-cols-3 gap-8">
+                    <li class="border border-line rounded-card p-8 bg-surface">
+                        <h3 class="font-display text-xl font-bold">Cơ bản</h3>
+                        <p class="text-3xl font-extrabold text-ink my-4">499k <span
+                                class="text-sm font-normal text-muted">/ tháng</span></p>
+                        <button type="button" class="btn btn-outline w-full mb-6">Đăng ký ngay</button>
+                    </li>
+                    <li class="border-2 border-brand-600 rounded-card p-8 bg-surface relative shadow-md">
+                        <span
+                            class="absolute -top-3 right-6 bg-brand-600 text-white text-xs px-3 py-1 rounded-full font-bold">Phổ
+                            biến</span>
+                        <h3 class="font-display text-xl font-bold">Chuyên nghiệp</h3>
+                        <p class="text-3xl font-extrabold text-ink my-4">1,299k <span
+                                class="text-sm font-normal text-muted">/ tháng</span></p>
+                        <button type="button" class="btn btn-primary w-full mb-6">Đăng ký ngay</button>
+                    </li>
+                    <li class="border border-line rounded-card p-8 bg-surface">
+                        <h3 class="font-display text-xl font-bold">Doanh nghiệp</h3>
+                        <p class="text-3xl font-extrabold text-ink my-4">Liên hệ</p>
+                        <button type="button" class="btn btn-outline w-full mb-6">Liên hệ tư vấn</button>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 8. CÂU HỎI THƯỜNG GẶP (FAQ) SECTION -->
+        <section id="faq" aria-labelledby="faq-title" class="section-container max-w-4xl">
+            <h2 id="faq-title" class="font-display text-3xl font-bold text-center text-ink mb-12">Câu hỏi thường gặp
+            </h2>
+            <ul class="space-y-6">
+                <li class="border-b border-line pb-4">
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Tôi có thể dùng thử trước khi trả phí
+                        không?</h3>
+                    <p class="text-muted text-sm">Có, bạn có 14 ngày dùng thử miễn phí đầy đủ tính năng mà không cần
+                        nhập thẻ tín dụng.</p>
+                </li>
+                <li class="border-b border-line pb-4">
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Dữ liệu bệnh nhân có được bảo mật không?
+                    </h3>
+                    <p class="text-muted text-sm">Dữ liệu được mã hóa chuẩn SSL/TLS và lưu trữ theo tiêu chuẩn bảo mật y
+                        tế.</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 9. CALL TO ACTION (CTA) SECTION -->
+        <section aria-labelledby="cta-title" class="mx-auto max-w-6xl px-5 my-12">
+            <div class="bg-brand-600 text-white rounded-card p-10 text-center">
+                <h2 id="cta-title" class="font-display text-3xl font-bold mb-4">Sẵn sàng hiện đại hóa phòng khám của
+                    bạn?</h2>
+                <p class="mb-8 opacity-90 max-w-xl mx-auto">Cài đặt mất 10 phút, không cần thẻ ngân hàng, hỗ trợ kỹ
+                    thuật 24/7.</p>
+                <a href="#dang-ky" class="btn bg-white text-brand-600 hover:bg-slate-100 font-bold px-8 py-3.5">Bắt đầu
+                    dùng thử miễn phí</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 10. FOOTER SECTION -->
+    <footer class="border-t border-line py-12 bg-surface">
+        <div
+            class="mx-auto max-w-6xl px-5 flex flex-col md:flex-row items-center justify-between gap-6 text-sm text-muted">
+            <p>© 2026 MedCare SaaS. Môn học Thực hành Thiết kế Web.</p>
+            <ul class="flex gap-6">
+                <li><a href="#" class="hover:text-brand-600">Chính sách bảo mật</a></li>
+                <li><a href="#" class="hover:text-brand-600">Điều khoản dịch vụ</a></li>
+                <li><a href="#" class="hover:text-brand-600">Thực tập & Tuyển dụng</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+>>>>>>> origin/main
 </html>
